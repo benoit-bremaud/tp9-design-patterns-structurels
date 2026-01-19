@@ -1,0 +1,21 @@
+{
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+
+  "editor.formatOnSave": true,
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+
+  "files.exclude": {
+    "**/.idea": true,
+    "**/*.iml": true,
+    "**/out": true,
+    "**/target": true
+  },
+
+  "search.exclude": {
+    "**/out": true,
+    "**/target": true
+  }
+}

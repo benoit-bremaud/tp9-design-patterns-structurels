@@ -1,0 +1,15 @@
+# Java build output
+out/
+target/
+*.class
+
+# IDEs
+.idea/
+*.iml
+
+# VSCode (keep workspace settings only)
+.vscode/*
+!.vscode/settings.json
+
+# OS
+.DS_Store

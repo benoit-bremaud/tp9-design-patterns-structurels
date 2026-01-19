@@ -1,0 +1,7 @@
+# Project-local Codex configuration (applies to this repository only)
+
+approval_policy = "untrusted"
+sandbox_mode = "workspace-write"
+
+# Keep network disabled in workspace-write mode
+sandbox_workspace_write.network_access = false
